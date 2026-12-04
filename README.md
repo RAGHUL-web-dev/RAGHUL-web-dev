@@ -17,7 +17,6 @@
 <a href="#problem-solving">Problem Solving</a> &nbsp;·&nbsp;
 <a href="#explore-my-work">Explore</a> &nbsp;·&nbsp;
 <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
-<a href="#guestbook">Guestbook</a> &nbsp;·&nbsp;
 <a href="#connect">Connect</a>
 </sub>
 
@@ -62,14 +61,14 @@ I enjoy turning ideas into working software and exploring how modern technology 
 
 ## Tech Stack
 
-| | |
-| :-- | :-- |
-| **Languages** | <img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,java&theme=dark" alt="C++, Python, JavaScript, TypeScript, Java"/> |
-| **Frontend** | <img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,bootstrap&theme=dark" alt="HTML, CSS, React, Next.js, Vite, Tailwind, Bootstrap"/> |
-| **Backend** | <img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma&theme=dark" alt="Node.js, Express, NestJS, Prisma"/> |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql&theme=dark" alt="MongoDB, PostgreSQL, MySQL"/> |
-| **AI / ML** | <img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/> |
-| **Cloud & Tools** | <img src="https://skillicons.dev/icons?i=aws,docker,git,github,vercel,vscode,figma,postman&theme=dark" alt="AWS, Docker, Git, GitHub, Vercel, VS Code, Figma, Postman"/> |
+<table>
+<tr><td width="150"><b>Languages</b></td><td><img src="https://skillicons.dev/icons?i=cpp,python,javascript,typescript,java&theme=dark" alt="C++, Python, JavaScript, TypeScript, Java"/></td></tr>
+<tr><td width="150"><b>Frontend</b></td><td><img src="https://skillicons.dev/icons?i=html,css,react,nextjs,vite,tailwind,bootstrap&theme=dark" alt="HTML, CSS, React, Next.js, Vite, Tailwind, Bootstrap"/></td></tr>
+<tr><td width="150"><b>Backend</b></td><td><img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,prisma&theme=dark" alt="Node.js, Express, NestJS, Prisma"/></td></tr>
+<tr><td width="150"><b>Databases</b></td><td><img src="https://skillicons.dev/icons?i=mongodb,postgresql,mysql&theme=dark" alt="MongoDB, PostgreSQL, MySQL"/></td></tr>
+<tr><td width="150"><b>AI / ML</b></td><td><img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv&theme=dark" alt="PyTorch, TensorFlow, scikit-learn, OpenCV"/></td></tr>
+<tr><td width="150"><b>Cloud & Tools</b></td><td><img src="https://skillicons.dev/icons?i=aws,docker,git,github,vercel,vscode,figma,postman&theme=dark" alt="AWS, Docker, Git, GitHub, Vercel, VS Code, Figma, Postman"/></td></tr>
+</table>
 
 <details>
 <summary><b>More detail on the stack</b></summary>
@@ -214,8 +213,6 @@ flowchart LR
 
 <img src="https://streak-stats.demolab.com?user=RAGHUL-web-dev&hide_border=true&border_radius=10&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=8B949E&currStreakNum=E6EDF3&sideNums=E6EDF3&dates=6E7681&stroke=30363D" width="80%" alt="GitHub contribution streak"/>
 
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/RAGHUL-web-dev/RAGHUL-web-dev/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/RAGHUL-web-dev/RAGHUL-web-dev/output/github-snake.svg"/>
@@ -223,22 +220,6 @@ flowchart LR
 </picture>
 
 </div>
-
-## Guestbook
-
-<div align="center">
-
-Visited my profile? Leave a short note. It appears here automatically within about a minute.
-
-<a href="https://github.com/RAGHUL-web-dev/RAGHUL-web-dev/issues/new?template=guestbook.yml"><img src="https://img.shields.io/badge/Sign_the_guestbook-58a6ff?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=58a6ff&color=58a6ff" alt="Sign the guestbook"/></a>
-
-</div>
-
-<!-- GUESTBOOK:START -->
-<p align="center"><sub>No signatures yet. Be the first to sign!</sub></p>
-<!-- GUESTBOOK:END -->
-
-<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## Where I'm Based
 
