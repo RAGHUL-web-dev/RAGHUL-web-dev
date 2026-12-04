@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="380" viewBox="0 0 1000 380" role="img" aria-label="Terminal: whoami — Raghul J, Software Engineer in Chennai. Mission: turning ideas into reliable, scalable, production-ready AI systems. Exploring LLMs, RAG, AI agents, computer vision, system design and DSA. Motto: Build. Learn. Improve.">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter><clipPath id="c0"><rect x="40" y="80" height="34" width="0"><animate attributeName="width" values="162;162;268;268;0" keyTimes="0;0.0333;0.0678;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c1"><rect x="40" y="112" height="34" width="0"><animate attributeName="width" values="0;0;571;571;0" keyTimes="0;0.0956;0.1150;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c2"><rect x="40" y="144" height="34" width="0"><animate attributeName="width" values="162;162;366;366;0" keyTimes="0;0.1650;0.2344;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c3"><rect x="40" y="176" height="34" width="0"><animate attributeName="width" values="0;0;765;765;0" keyTimes="0;0.2622;0.2817;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c4"><rect x="40" y="208" height="34" width="0"><animate attributeName="width" values="162;162;463;463;0" keyTimes="0;0.3317;0.4361;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c5"><rect x="40" y="240" height="34" width="0"><animate attributeName="width" values="0;0;722;722;0" keyTimes="0;0.4639;0.4833;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c6"><rect x="40" y="272" height="34" width="0"><animate attributeName="width" values="162;162;322;322;0" keyTimes="0;0.5333;0.5872;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath><clipPath id="c7"><rect x="40" y="304" height="34" width="0"><animate attributeName="width" values="0;0;279;279;0" keyTimes="0;0.6150;0.6344;0.96;1" dur="18s" repeatCount="indefinite"/></rect></clipPath></defs>
+  <style>
+    .t{font:500 18px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace}
+    .title{font:500 14px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#64748b}
+    .cur{animation:blink 1s steps(1) infinite}
+    @keyframes blink{50%{opacity:0}}
+    .scan{animation:scan 6s linear infinite}
+    @keyframes scan{from{transform:translateY(-40px)}to{transform:translateY(380px)}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="998" height="378" rx="16" fill="url(#panel)" stroke="url(#brand)" stroke-opacity=".55" stroke-width="1.5"/>
+  <path d="M1 17a16 16 0 0 1 16-16h966a16 16 0 0 1 16 16v31H1z" fill="#ffffff" fill-opacity=".04"/>
+  <circle cx="30" cy="25" r="7" fill="#ff5f57"/><circle cx="54" cy="25" r="7" fill="#febc2e"/><circle cx="78" cy="25" r="7" fill="#28c840"/>
+  <text x="500.0" y="30" text-anchor="middle" class="title">raghul@dev: ~/profile — zsh</text>
+  <text x="40" y="104" clip-path="url(#c0)" class="t"><tspan fill="#34d399">raghul</tspan><tspan fill="#64748b">@</tspan><tspan fill="#22d3ee">dev</tspan><tspan fill="#64748b"> ~ $ </tspan><tspan fill="#f1f5f9">whoami</tspan></text><text x="40" y="136" clip-path="url(#c1)" class="t"><tspan fill="#a78bfa">❯ </tspan><tspan fill="#cbd5e1">Raghul J  —  Software Engineer  ·  Chennai, India</tspan></text><text x="40" y="168" clip-path="url(#c2)" class="t"><tspan fill="#34d399">raghul</tspan><tspan fill="#64748b">@</tspan><tspan fill="#22d3ee">dev</tspan><tspan fill="#64748b"> ~ $ </tspan><tspan fill="#f1f5f9">cat mission.txt</tspan></text><text x="40" y="200" clip-path="url(#c3)" class="t"><tspan fill="#a78bfa">❯ </tspan><tspan fill="#cbd5e1">Turning ideas into reliable, scalable, production-ready AI systems.</tspan></text><text x="40" y="232" clip-path="url(#c4)" class="t"><tspan fill="#34d399">raghul</tspan><tspan fill="#64748b">@</tspan><tspan fill="#22d3ee">dev</tspan><tspan fill="#64748b"> ~ $ </tspan><tspan fill="#f1f5f9">ls ./currently_exploring</tspan></text><text x="40" y="264" clip-path="url(#c5)" class="t"><tspan fill="#a78bfa">❯ </tspan><tspan fill="#cbd5e1">LLMs/  RAG/  AI-Agents/  Computer-Vision/  System-Design/  DSA/</tspan></text><text x="40" y="296" clip-path="url(#c6)" class="t"><tspan fill="#34d399">raghul</tspan><tspan fill="#64748b">@</tspan><tspan fill="#22d3ee">dev</tspan><tspan fill="#64748b"> ~ $ </tspan><tspan fill="#f1f5f9">echo $MOTTO</tspan></text><text x="40" y="328" clip-path="url(#c7)" class="t"><tspan fill="#a78bfa">❯ </tspan><tspan fill="url(#brand)" font-weight="700">Build. Learn. Improve.</tspan></text>
+  <rect x="40" y="342" width="11" height="20" fill="#22d3ee" class="cur"/>
+  <rect class="scan" x="2" y="0" width="996" height="40" fill="url(#brand)" opacity=".035"/>
+</svg>

@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="340" viewBox="0 0 600 340" role="img" aria-label="TruthLens: AI-powered multimodal misinformation detection">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <clipPath id="vis"><rect x="14" y="14" width="572" height="172" rx="12"/></clipPath>
+  </defs>
+  <style>
+    .ttl{font:800 26px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;fill:#f8fafc}
+    .tl{font:500 15px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;fill:#94a3b8}
+    .tag{font:600 13px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#e2e8f0}
+    .lbl{font:700 12px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#cbd5e1;letter-spacing:1px}
+    .border{stroke-dasharray:60 1800;animation:trace 7s linear infinite}
+    @keyframes trace{to{stroke-dashoffset:-1860}}
+    
+    .beam{animation:sweep 3s ease-in-out infinite alternate}
+    .beamline{animation:sweepl 3s ease-in-out infinite alternate}
+    @keyframes sweep{from{transform:translateX(-40px)}to{transform:translateX(540px)}}
+    @keyframes sweepl{from{transform:translateX(30px)}to{transform:translateX(610px)}}
+    .m rect{animation:lit 3s ease-in-out infinite;animation-delay:inherit}
+    .m{animation:none}
+    @keyframes lit{0%,100%{stroke-opacity:.3;fill:#0f172a}20%{stroke-opacity:1;fill:#0e2a3a}40%{stroke-opacity:.3;fill:#0f172a}}
+    .v1{animation:v 6s infinite} .v2{animation:v 6s -3s infinite}
+    @keyframes v{0%,45%{opacity:1}50%,95%{opacity:0}100%{opacity:1}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="598" height="338" rx="18" fill="url(#panel)" stroke="#ffffff" stroke-opacity=".08"/>
+  <rect x="1" y="1" width="598" height="338" rx="18" fill="none" stroke="#22d3ee" stroke-width="2.5" class="border" filter="url(#glow)"/>
+  <rect x="14" y="14" width="572" height="172" rx="12" fill="#060912"/>
+  <g clip-path="url(#vis)"><defs><linearGradient id="beam" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="1" stop-color="#22d3ee" stop-opacity=".35"/></linearGradient></defs>
+      <rect x="14" y="14" width="572" height="172" fill="url(#panel)"/>
+      
+      <g class="m" style="animation-delay:0.0s">
+        <rect x="44" y="60" width="90" height="56" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/>
+        <text x="89" y="93" text-anchor="middle" class="lbl">TEXT</text>
+      </g>
+      <g class="m" style="animation-delay:0.6s">
+        <rect x="150" y="60" width="90" height="56" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/>
+        <text x="195" y="93" text-anchor="middle" class="lbl">IMAGE</text>
+      </g>
+      <g class="m" style="animation-delay:1.2s">
+        <rect x="256" y="60" width="90" height="56" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/>
+        <text x="301" y="93" text-anchor="middle" class="lbl">VIDEO</text>
+      </g>
+      <g class="m" style="animation-delay:1.8s">
+        <rect x="362" y="60" width="90" height="56" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/>
+        <text x="407" y="93" text-anchor="middle" class="lbl">AUDIO</text>
+      </g>
+      <g class="m" style="animation-delay:2.4s">
+        <rect x="468" y="60" width="90" height="56" rx="10" fill="#0f172a" stroke="#22d3ee" stroke-opacity=".35"/>
+        <text x="513" y="93" text-anchor="middle" class="lbl">URL</text>
+      </g>
+      <rect class="beam" x="0" y="40" width="70" height="96" fill="url(#beam)"/>
+      <line class="beamline" x1="0" y1="40" x2="0" y2="136" stroke="#22d3ee" stroke-width="2" filter="url(#glow)"/>
+      <g class="v1"><rect x="196" y="140" width="208" height="30" rx="15" fill="#34d399" fill-opacity=".15" stroke="#34d399"/>
+        <text x="300" y="160" text-anchor="middle" class="lbl" fill="#34d399" style="fill:#34d399">✓ LIKELY AUTHENTIC</text></g>
+      <g class="v2"><rect x="196" y="140" width="208" height="30" rx="15" fill="#fbbf24" fill-opacity=".15" stroke="#fbbf24"/>
+        <text x="300" y="160" text-anchor="middle" class="lbl" style="fill:#fbbf24">⚠ LIKELY MISLEADING</text></g>
+      <text x="30" y="38" class="lbl" style="fill:#64748b">MULTIMODAL ANALYSIS</text></g>
+  <text x="28" y="232" class="ttl">TruthLens</text>
+  <text x="28" y="262" class="tl">AI-powered multimodal misinformation detection</text>
+  <rect x="28" y="290" width="83" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".5"/><text x="70" y="309" text-anchor="middle" class="tag">Next.js</text><rect x="119.39999999999999" y="290" width="75" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".5"/><text x="157" y="309" text-anchor="middle" class="tag">Python</text><rect x="202.59999999999997" y="290" width="83" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".5"/><text x="244" y="309" text-anchor="middle" class="tag">PyTorch</text><rect x="293.99999999999994" y="290" width="51" height="28" rx="14" fill="#22d3ee" fill-opacity=".1" stroke="#22d3ee" stroke-opacity=".5"/><text x="319" y="309" text-anchor="middle" class="tag">RAG</text>
+</svg>

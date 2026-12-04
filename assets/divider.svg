@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="24" viewBox="0 0 1200 24">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <linearGradient id="fade" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+    <mask id="m"><rect width="1200" height="24" fill="url(#fade)"/></mask>
+  </defs>
+  <style>.c{animation:run 4s ease-in-out infinite alternate}@keyframes run{from{transform:translateX(-500px)}to{transform:translateX(500px)}}@media (prefers-reduced-motion: reduce){*{animation:none!important}}</style>
+  <g mask="url(#m)">
+    <rect x="0" y="11" width="1200" height="2" fill="url(#brand)" opacity=".35"/>
+    <g class="c"><rect x="560" y="10" width="80" height="4" rx="2" fill="url(#brand)" filter="url(#glow)"/></g>
+  </g>
+</svg>

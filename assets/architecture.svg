@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="600" viewBox="0 0 1200 600" role="img" aria-label="Engineering journey: Frontend, Backend and Cloud feed into AI Systems (LLMs, RAG, Agents), which feed into Production AI (Evaluation, Observability, Reliability), converging on AI Engineering.">
+  <defs>
+    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
+    </linearGradient>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#fff" fill-opacity=".06"/></pattern>
+  </defs>
+  <style>
+    .wire{fill:none;stroke:#94a3b8;stroke-opacity:.18;stroke-width:1.5}
+    .flow{fill:none;stroke-width:2.4;stroke-linecap:round;stroke-dasharray:8 22;animation:flow 1.6s linear infinite}
+    @keyframes flow{to{stroke-dashoffset:-30}}
+    .bt{font:700 19px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;fill:#f1f5f9}
+    .bs{font:500 13.5px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#94a3b8}
+    .hub{font-family:'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;font-weight:800;letter-spacing:3px}
+    .pop{opacity:0;animation:pop .7s ease-out forwards}
+    @keyframes pop{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+    @media (prefers-reduced-motion: reduce){*{animation:none!important}}
+  </style>
+  <rect x="1" y="1" width="1198" height="598" rx="20" fill="#080c18" stroke="url(#brand)" stroke-opacity=".35"/>
+  <rect x="1" y="1" width="1198" height="598" rx="20" fill="url(#dots)"/>
+  <path d="M250 106 C250 136 600 126 600 143" class="wire"/><path d="M600 106 C600 136 600 126 600 143" class="wire"/><path d="M950 106 C950 136 600 126 600 143" class="wire"/><path d="M250 296 C250 326 600 316 600 333" class="wire"/><path d="M600 177 C600 194 250 200 250 230" class="wire"/><path d="M600 296 C600 326 600 316 600 333" class="wire"/><path d="M600 177 C600 194 600 200 600 230" class="wire"/><path d="M950 296 C950 326 600 316 600 333" class="wire"/><path d="M600 177 C600 194 950 200 950 230" class="wire"/><path d="M250 486 C250 516 600 506 600 523" class="wire"/><path d="M600 367 C600 384 250 390 250 420" class="wire"/><path d="M600 486 C600 516 600 506 600 523" class="wire"/><path d="M600 367 C600 384 600 390 600 420" class="wire"/><path d="M950 486 C950 516 600 506 600 523" class="wire"/><path d="M600 367 C600 384 950 390 950 420" class="wire"/>
+  <path d="M250 106 C250 136 600 126 600 143" class="flow" stroke="#22d3ee" style="animation-delay:-0.0s"/><path d="M600 106 C600 136 600 126 600 143" class="flow" stroke="#22d3ee" style="animation-delay:-0.4s"/><path d="M950 106 C950 136 600 126 600 143" class="flow" stroke="#22d3ee" style="animation-delay:-0.8s"/><path d="M250 296 C250 326 600 316 600 333" class="flow" stroke="#a78bfa" style="animation-delay:-0.0s"/><path d="M600 177 C600 194 250 200 250 230" class="flow" stroke="#a78bfa" style="animation-delay:-0.0s"/><path d="M600 296 C600 326 600 316 600 333" class="flow" stroke="#a78bfa" style="animation-delay:-0.4s"/><path d="M600 177 C600 194 600 200 600 230" class="flow" stroke="#a78bfa" style="animation-delay:-0.5s"/><path d="M950 296 C950 326 600 316 600 333" class="flow" stroke="#a78bfa" style="animation-delay:-0.8s"/><path d="M600 177 C600 194 950 200 950 230" class="flow" stroke="#a78bfa" style="animation-delay:-1.0s"/><path d="M250 486 C250 516 600 506 600 523" class="flow" stroke="#f472b6" style="animation-delay:-0.0s"/><path d="M600 367 C600 384 250 390 250 420" class="flow" stroke="#f472b6" style="animation-delay:-0.0s"/><path d="M600 486 C600 516 600 506 600 523" class="flow" stroke="#f472b6" style="animation-delay:-0.4s"/><path d="M600 367 C600 384 600 390 600 420" class="flow" stroke="#f472b6" style="animation-delay:-0.5s"/><path d="M950 486 C950 516 600 506 600 523" class="flow" stroke="#f472b6" style="animation-delay:-0.8s"/><path d="M600 367 C600 384 950 390 950 420" class="flow" stroke="#f472b6" style="animation-delay:-1.0s"/>
+  
+    <g class="pop" style="animation-delay:0.00s">
+      <rect x="125.0" y="40" width="250" height="66" rx="14" fill="url(#panel)" stroke="#22d3ee" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="147.0" cy="64" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.00s" repeatCount="indefinite"/></circle>
+      <text x="161.0" y="69" class="bt">Frontend</text>
+      <text x="147.0" y="91" class="bs">React · Next.js · GSAP</text>
+    </g>
+    <g class="pop" style="animation-delay:0.12s">
+      <rect x="475.0" y="40" width="250" height="66" rx="14" fill="url(#panel)" stroke="#22d3ee" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="497.0" cy="64" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.12s" repeatCount="indefinite"/></circle>
+      <text x="511.0" y="69" class="bt">Backend</text>
+      <text x="497.0" y="91" class="bs">Node.js · NestJS · APIs</text>
+    </g>
+    <g class="pop" style="animation-delay:0.24s">
+      <rect x="825.0" y="40" width="250" height="66" rx="14" fill="url(#panel)" stroke="#22d3ee" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="847.0" cy="64" r="5" fill="#22d3ee"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.24s" repeatCount="indefinite"/></circle>
+      <text x="861.0" y="69" class="bt">Cloud</text>
+      <text x="847.0" y="91" class="bs">AWS · Docker · Vercel</text>
+    </g>
+    <g class="pop" style="animation-delay:0.35s">
+      <rect x="125.0" y="230" width="250" height="66" rx="14" fill="url(#panel)" stroke="#a78bfa" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="147.0" cy="254" r="5" fill="#a78bfa"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.35s" repeatCount="indefinite"/></circle>
+      <text x="161.0" y="259" class="bt">LLMs</text>
+      <text x="147.0" y="281" class="bs">Mistral · Local models</text>
+    </g>
+    <g class="pop" style="animation-delay:0.47s">
+      <rect x="475.0" y="230" width="250" height="66" rx="14" fill="url(#panel)" stroke="#a78bfa" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="497.0" cy="254" r="5" fill="#a78bfa"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.47s" repeatCount="indefinite"/></circle>
+      <text x="511.0" y="259" class="bt">RAG</text>
+      <text x="497.0" y="281" class="bs">Retrieval · Grounding</text>
+    </g>
+    <g class="pop" style="animation-delay:0.59s">
+      <rect x="825.0" y="230" width="250" height="66" rx="14" fill="url(#panel)" stroke="#a78bfa" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="847.0" cy="254" r="5" fill="#a78bfa"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.59s" repeatCount="indefinite"/></circle>
+      <text x="861.0" y="259" class="bt">Agents</text>
+      <text x="847.0" y="281" class="bs">Tools · Planning · Memory</text>
+    </g>
+    <g class="pop" style="animation-delay:0.70s">
+      <rect x="125.0" y="420" width="250" height="66" rx="14" fill="url(#panel)" stroke="#f472b6" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="147.0" cy="444" r="5" fill="#f472b6"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.70s" repeatCount="indefinite"/></circle>
+      <text x="161.0" y="449" class="bt">Evaluation</text>
+      <text x="147.0" y="471" class="bs">Benchmarks · Evals</text>
+    </g>
+    <g class="pop" style="animation-delay:0.82s">
+      <rect x="475.0" y="420" width="250" height="66" rx="14" fill="url(#panel)" stroke="#f472b6" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="497.0" cy="444" r="5" fill="#f472b6"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.82s" repeatCount="indefinite"/></circle>
+      <text x="511.0" y="449" class="bt">Observability</text>
+      <text x="497.0" y="471" class="bs">Traces · Logs · Cost</text>
+    </g>
+    <g class="pop" style="animation-delay:0.94s">
+      <rect x="825.0" y="420" width="250" height="66" rx="14" fill="url(#panel)" stroke="#f472b6" stroke-opacity=".6" stroke-width="1.4"/>
+      <circle cx="847.0" cy="444" r="5" fill="#f472b6"><animate attributeName="opacity" values="1;.25;1" dur="2s" begin="0.94s" repeatCount="indefinite"/></circle>
+      <text x="861.0" y="449" class="bt">Reliability</text>
+      <text x="847.0" y="471" class="bs">Guardrails · Governance</text>
+    </g>
+  
+    <g>
+      <rect x="470.0" y="143.0" width="260" height="34" rx="17.0" fill="#0b0f1a" stroke="#a78bfa" stroke-width="1.6" />
+      <text x="600" y="165.0" text-anchor="middle" class="hub" font-size="15" fill="#f1f5f9">AI SYSTEMS</text>
+    </g>
+    <g>
+      <rect x="470.0" y="333.0" width="260" height="34" rx="17.0" fill="#0b0f1a" stroke="#f472b6" stroke-width="1.6" />
+      <text x="600" y="355.0" text-anchor="middle" class="hub" font-size="15" fill="#f1f5f9">PRODUCTION AI</text>
+    </g>
+    <g>
+      <rect x="430.0" y="517.0" width="340" height="46" rx="23.0" fill="#0b0f1a" stroke="url(#brand)" stroke-width="2.4" filter="url(#glow)"/>
+      <text x="600" y="546.6666666666666" text-anchor="middle" class="hub" font-size="20" fill="url(#brand)">AI ENGINEERING</text>
+    </g>
+</svg>
