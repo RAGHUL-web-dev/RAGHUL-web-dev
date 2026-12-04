@@ -251,8 +251,6 @@ flowchart LR
 <a href="https://www.linkedin.com/in/raghul-j-74a029285/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 <a href="https://github.com/RAGHUL-web-dev"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 
-<br/><br/>
-
 <img src="./assets/footer.svg?v=2" alt="Build. Learn. Improve." width="100%"/>
 
 </div>
