@@ -1,27 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="200" viewBox="0 0 1200 200" role="img" aria-label="Build. Learn. Improve.">
-  <defs>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter><clipPath id="f"><rect width="1200" height="200" rx="20"/></clipPath></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="130" viewBox="0 0 1200 130" role="img" aria-label="Build. Learn. Improve.">
   <style>
-    .w1{animation:wv 9s linear infinite} .w2{animation:wv 13s linear infinite reverse} .w3{animation:wv 17s linear infinite}
-    @keyframes wv{to{transform:translateX(-400px)}}
-    .m{font:800 40px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;fill:url(#brand);letter-spacing:4px}
-    .s{font:500 15px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#94a3b8;letter-spacing:2px}
+    .m{font:600 24px 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#e6edf3;letter-spacing:6px}
+    .s{font:400 13px 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace;fill:#8b949e;letter-spacing:1px}
+    .c{animation:run 5s ease-in-out infinite alternate}@keyframes run{from{transform:translateX(0)}to{transform:translateX(220px)}}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   </style>
-  <g clip-path="url(#f)">
-    <rect width="1200" height="200" fill="#070b16"/>
-    <path class="w3" d="M0 130 Q100.0 116 200.0 130 Q300.0 144 400.0 130 Q500.0 116 600.0 130 Q700.0 144 800.0 130 Q900.0 116 1000.0 130 Q1100.0 144 1200.0 130 Q1300.0 116 1400.0 130 Q1500.0 144 1600.0 130 Q1700.0 116 1800.0 130 Q1900.0 144 2000.0 130 V200 H0Z" fill="#f472b6" opacity=".07"/>
-    <path class="w2" d="M0 145 Q100.0 127 200.0 145 Q300.0 163 400.0 145 Q500.0 127 600.0 145 Q700.0 163 800.0 145 Q900.0 127 1000.0 145 Q1100.0 163 1200.0 145 Q1300.0 127 1400.0 145 Q1500.0 163 1600.0 145 Q1700.0 127 1800.0 145 Q1900.0 163 2000.0 145 V200 H0Z" fill="#a78bfa" opacity=".09"/>
-    <path class="w1" d="M0 160 Q100.0 148 200.0 160 Q300.0 172 400.0 160 Q500.0 148 600.0 160 Q700.0 172 800.0 160 Q900.0 148 1000.0 160 Q1100.0 172 1200.0 160 Q1300.0 148 1400.0 160 Q1500.0 172 1600.0 160 Q1700.0 148 1800.0 160 Q1900.0 172 2000.0 160 V200 H0Z" fill="#22d3ee" opacity=".10"/>
-    <text x="600" y="82" text-anchor="middle" class="m">BUILD · LEARN · IMPROVE</text>
-    <text x="600" y="114" text-anchor="middle" class="s">thanks for stopping by — let's build something together</text>
-  </g>
+  <rect x=".5" y=".5" width="1199" height="129" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="600" y="58" text-anchor="middle" class="m">BUILD · LEARN · IMPROVE</text>
+  <rect x="470" y="76" width="260" height="1" fill="#30363d"/>
+  <rect class="c" x="470" y="75.5" width="40" height="2" fill="#58a6ff"/>
+  <text x="600" y="104" text-anchor="middle" class="s">Thanks for visiting — let's build something meaningful.</text>
 </svg>

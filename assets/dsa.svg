@@ -1,106 +1,85 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Problem solving in C++: Arrays, Strings, Linked Lists, Stacks &amp; Queues, Recursion, Trees, Graphs, Sorting &amp; Searching, Dynamic Programming, System Design">
-  <defs>
-    <linearGradient id="brand" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#f472b6"/>
-    </linearGradient>
-    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#0d1323"/><stop offset="1" stop-color="#130f26"/>
-    </linearGradient>
-    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter></defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="250" viewBox="0 0 1100 250" role="img" aria-label="Problem solving in C++: Arrays, Strings, Linked Lists, Stacks &amp; Queues, Recursion, Trees, Graphs, Sorting &amp; Searching, Dynamic Programming, System Design">
   <style>
-    .code{font:600 20px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#e2e8f0}
-    .chip{font:600 14.5px 'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif;fill:#e2e8f0}
-    .idx{font:600 13px 'JetBrains Mono', 'Fira Code', Consolas, 'Courier New', monospace;fill:#64748b}
+    .code{font:500 18px 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace;fill:#e6edf3}
+    .chip{font:500 14.5px 'Segoe UI', 'Inter', -apple-system, 'Helvetica Neue', Arial, sans-serif;fill:#e6edf3}
+    .meta{font:600 11.5px 'JetBrains Mono', 'SF Mono', Consolas, 'Courier New', monospace;fill:#6e7681;letter-spacing:2px}
     .cur{animation:blink 1s steps(1) infinite}@keyframes blink{50%{opacity:0}}
     @media (prefers-reduced-motion: reduce){*{animation:none!important}}
   </style>
-  <rect x="1" y="1" width="1098" height="298" rx="18" fill="url(#panel)" stroke="url(#brand)" stroke-opacity=".45"/>
-  <text x="30" y="56" class="code"><tspan fill="#f472b6">while</tspan> (learning) { <tspan fill="#22d3ee">solve</tspan>(problem); <tspan fill="#a78bfa">improve</tspan>(); }<tspan class="cur" fill="#22d3ee">▍</tspan></text>
-  <text x="1070" y="56" text-anchor="end" class="idx" style="font-size:14px">C++ · ALGORITHMS · DATA STRUCTURES</text>
-  <rect x="30" y="76" width="0" height="3" rx="1.5" fill="url(#brand)">
-    <animate attributeName="width" values="0;1040" dur="8.5s" repeatCount="indefinite"/>
-  </rect>
+  <rect x=".5" y=".5" width="1099" height="249" rx="12" fill="#0d1117" stroke="#30363d"/>
+  <text x="30" y="50" class="code"><tspan fill="#58a6ff">while</tspan> (learning) { solve(problem); improve(); }<tspan class="cur" fill="#58a6ff">▍</tspan></text>
+  <text x="1070" y="50" text-anchor="end" class="meta">C++ · DATA STRUCTURES &amp; ALGORITHMS</text>
+  <rect x="30" y="70" width="1040" height="2" fill="#30363d"/>
+  <rect x="30" y="70" width="0" height="2" fill="#58a6ff"><animate attributeName="width" values="0;1040" dur="8.5s" repeatCount="indefinite"/></rect>
   
-    <g>
-      <rect x="30" y="110" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.000;0.071;0.121;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.000;0.071;0.121;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="46" y="140" class="idx">00</text>
-      <text x="72" y="140" class="chip">Arrays</text>
-    </g>
-    <g>
-      <rect x="242" y="110" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.082;0.153;0.203;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.082;0.153;0.203;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="258" y="140" class="idx">01</text>
-      <text x="284" y="140" class="chip">Strings</text>
-    </g>
-    <g>
-      <rect x="454" y="110" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.165;0.235;0.285;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.165;0.235;0.285;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="470" y="140" class="idx">02</text>
-      <text x="496" y="140" class="chip">Linked Lists</text>
-    </g>
-    <g>
-      <rect x="666" y="110" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.247;0.318;0.368;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.247;0.318;0.368;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="682" y="140" class="idx">03</text>
-      <text x="708" y="140" class="chip">Stacks &amp; Queues</text>
-    </g>
-    <g>
-      <rect x="878" y="110" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.329;0.400;0.450;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.329;0.400;0.450;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="894" y="140" class="idx">04</text>
-      <text x="920" y="140" class="chip">Recursion</text>
-    </g>
-    <g>
-      <rect x="30" y="180" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.412;0.482;0.532;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.412;0.482;0.532;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="46" y="210" class="idx">05</text>
-      <text x="72" y="210" class="chip">Trees</text>
-    </g>
-    <g>
-      <rect x="242" y="180" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.494;0.565;0.615;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.494;0.565;0.615;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="258" y="210" class="idx">06</text>
-      <text x="284" y="210" class="chip">Graphs</text>
-    </g>
-    <g>
-      <rect x="454" y="180" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.576;0.647;0.697;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.576;0.647;0.697;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="470" y="210" class="idx">07</text>
-      <text x="496" y="210" class="chip">Sorting &amp; Searching</text>
-    </g>
-    <g>
-      <rect x="666" y="180" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.659;0.729;0.779;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.659;0.729;0.779;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="682" y="210" class="idx">08</text>
-      <text x="708" y="210" class="chip">Dynamic Programming</text>
-    </g>
-    <g>
-      <rect x="878" y="180" width="200" height="48" rx="12" fill="#0d1323" stroke="#334155">
-        <animate attributeName="stroke" values="#334155;#334155;#22d3ee;#a78bfa;#a78bfa" keyTimes="0;0.741;0.812;0.862;1" dur="8.5s" repeatCount="indefinite"/>
-        <animate attributeName="fill" values="#0d1323;#0d1323;#0e2a3a;#151036;#151036" keyTimes="0;0.741;0.812;0.862;1" dur="8.5s" repeatCount="indefinite"/>
-      </rect>
-      <text x="894" y="210" class="idx">09</text>
-      <text x="920" y="210" class="chip">System Design</text>
-    </g>
+    <rect x="30" y="100" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.000;0.059;0.109;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="48" cy="124" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.000;0.059;0.109;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="62" y="129" class="chip">Arrays</text>
+    <rect x="242" y="100" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.082;0.141;0.191;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="260" cy="124" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.082;0.141;0.191;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="274" y="129" class="chip">Strings</text>
+    <rect x="454" y="100" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.165;0.224;0.274;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="472" cy="124" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.165;0.224;0.274;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="486" y="129" class="chip">Linked Lists</text>
+    <rect x="666" y="100" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.247;0.306;0.356;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="684" cy="124" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.247;0.306;0.356;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="698" y="129" class="chip">Stacks &amp; Queues</text>
+    <rect x="878" y="100" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.329;0.388;0.438;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="896" cy="124" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.329;0.388;0.438;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="910" y="129" class="chip">Recursion</text>
+    <rect x="30" y="166" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.412;0.471;0.521;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="48" cy="190" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.412;0.471;0.521;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="62" y="195" class="chip">Trees</text>
+    <rect x="242" y="166" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.494;0.553;0.603;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="260" cy="190" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.494;0.553;0.603;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="274" y="195" class="chip">Graphs</text>
+    <rect x="454" y="166" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.576;0.635;0.685;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="472" cy="190" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.576;0.635;0.685;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="486" y="195" class="chip">Sorting &amp; Searching</text>
+    <rect x="666" y="166" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.659;0.718;0.768;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="684" cy="190" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.659;0.718;0.768;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="698" y="195" class="chip">Dynamic Programming</text>
+    <rect x="878" y="166" width="200" height="48" rx="8" fill="#161b22" stroke="#30363d">
+      <animate attributeName="stroke" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.741;0.800;0.850;1" dur="8.5s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="896" cy="190" r="4" fill="#30363d">
+      <animate attributeName="fill" values="#30363d;#30363d;#58a6ff;#58a6ff;#58a6ff" keyTimes="0;0.741;0.800;0.850;1" dur="8.5s" repeatCount="indefinite"/>
+    </circle>
+    <text x="910" y="195" class="chip">System Design</text>
 </svg>
