@@ -1,5 +1,5 @@
 <a href="https://github.com/RAGHUL-web-dev">
-  <img src="./assets/hero.svg" alt="Raghul J — Software Engineer building AI-powered and scalable software systems" width="100%" />
+  <img src="./assets/hero.svg?v=2" alt="Raghul J — Software Engineer building AI-powered and scalable software systems" width="100%" />
 </a>
 
 <div align="center">
@@ -21,11 +21,11 @@
 
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## About
 
-<img src="./assets/about-terminal.svg" alt="whoami: Raghul J, Software Engineer in Chennai, India" width="100%" />
+<img src="./assets/about-terminal.svg?v=2" alt="whoami: Raghul J, Software Engineer in Chennai, India" width="100%" />
 
 I enjoy turning ideas into working software and exploring how modern technology solves practical problems. My journey started with **web development** and expanded into **full-stack engineering, AI/ML and computer vision**. Today I'm strengthening my fundamentals while learning to design and build **reliable, scalable, production-ready AI systems**.
 
@@ -56,7 +56,7 @@ I enjoy turning ideas into working software and exploring how modern technology 
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## Tech Stack
 
@@ -83,14 +83,14 @@ I enjoy turning ideas into working software and exploring how modern technology 
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## Featured Projects
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-truthlens.svg" width="100%" alt="TruthLens — AI-powered multimodal misinformation detection"/></a>
+<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-truthlens.svg?v=2" width="100%" alt="TruthLens — AI-powered multimodal misinformation detection"/></a>
 <details>
 <summary>Project details</summary>
 <br/>
@@ -98,7 +98,7 @@ AI-powered platform that analyzes <b>text, images, videos, audio and URLs</b> to
 </details>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-jarvis.svg" width="100%" alt="Jarvis AI — offline personal AI assistant"/></a>
+<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-jarvis.svg?v=2" width="100%" alt="Jarvis AI — offline personal AI assistant"/></a>
 <details>
 <summary>Project details</summary>
 <br/>
@@ -108,7 +108,7 @@ Offline personal assistant built around local AI: <b>local LLMs, voice interacti
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/RAGHUL-web-dev/DeepFake-Detection"><img src="./assets/project-deepfake.svg" width="100%" alt="Deepfake Detection — deep learning for manipulated facial media"/></a>
+<a href="https://github.com/RAGHUL-web-dev/DeepFake-Detection"><img src="./assets/project-deepfake.svg?v=2" width="100%" alt="Deepfake Detection — deep learning for manipulated facial media"/></a>
 <details>
 <summary>Project details</summary>
 <br/>
@@ -116,7 +116,7 @@ Deep learning pipeline using <b>EfficientNet-B4</b> on <b>FaceForensics++</b>: v
 </details>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-agentops.svg" width="100%" alt="AI AgentOps — operating AI agents reliably in production"/></a>
+<a href="https://github.com/RAGHUL-web-dev?tab=repositories"><img src="./assets/project-agentops.svg?v=2" width="100%" alt="AI AgentOps — operating AI agents reliably in production"/></a>
 <details>
 <summary>Project details</summary>
 <br/>
@@ -126,23 +126,23 @@ The engineering layer for running AI agents in production: <b>lifecycle manageme
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## Engineering Journey
 
 My interests are moving beyond building applications toward understanding how **complete software systems** work, from the interface all the way to production AI.
 
-<img src="./assets/architecture.svg" alt="Frontend, Backend and Cloud lead into AI Systems (LLMs, RAG, Agents), then Production AI (Evaluation, Observability, Reliability), converging on AI Engineering" width="100%" />
+<img src="./assets/architecture.svg?v=2" alt="Frontend, Backend and Cloud lead into AI Systems (LLMs, RAG, Agents), then Production AI (Evaluation, Observability, Reliability), converging on AI Engineering" width="100%" />
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## Problem Solving
 
 I use **C++** to sharpen problem-solving and algorithmic thinking.
 
-<img src="./assets/dsa.svg" alt="DSA topics: Arrays, Strings, Linked Lists, Stacks and Queues, Recursion, Trees, Graphs, Sorting and Searching, Dynamic Programming, System Design" width="100%" />
+<img src="./assets/dsa.svg?v=2" alt="DSA topics: Arrays, Strings, Linked Lists, Stacks and Queues, Recursion, Trees, Graphs, Sorting and Searching, Dynamic Programming, System Design" width="100%" />
 
-<img src="./assets/divider.svg" width="100%" alt=""/>
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
 ## GitHub Activity
 
@@ -169,6 +169,6 @@ I use **C++** to sharpen problem-solving and algorithmic thinking.
 
 <br/><br/>
 
-<img src="./assets/footer.svg" alt="Build. Learn. Improve." width="100%"/>
+<img src="./assets/footer.svg?v=2" alt="Build. Learn. Improve." width="100%"/>
 
 </div>
