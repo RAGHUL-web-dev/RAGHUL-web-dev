@@ -221,29 +221,6 @@ flowchart LR
 
 </div>
 
-## Where I'm Based
-
-<sub>Interactive map: drag to move and scroll to zoom.</sub>
-
-```geojson
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "title": "Raghul J",
-        "description": "Software Engineer · Chennai, India",
-        "marker-color": "#58a6ff",
-        "marker-size": "large",
-        "marker-symbol": "star"
-      },
-      "geometry": { "type": "Point", "coordinates": [80.2707, 13.0827] }
-    }
-  ]
-}
-```
-
 ## Connect
 
 <div align="center">
