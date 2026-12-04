@@ -15,7 +15,9 @@
 <a href="#featured-projects">Projects</a> &nbsp;·&nbsp;
 <a href="#engineering-journey">Journey</a> &nbsp;·&nbsp;
 <a href="#problem-solving">Problem Solving</a> &nbsp;·&nbsp;
+<a href="#explore-my-work">Explore</a> &nbsp;·&nbsp;
 <a href="#github-activity">Activity</a> &nbsp;·&nbsp;
+<a href="#guestbook">Guestbook</a> &nbsp;·&nbsp;
 <a href="#connect">Connect</a>
 </sub>
 
@@ -144,6 +146,68 @@ I use **C++** to sharpen problem-solving and algorithmic thinking.
 
 <img src="./assets/divider.svg?v=2" width="100%" alt=""/>
 
+## Explore My Work
+
+<sub>Interactive: drag to pan, scroll or use the controls to zoom, and open it full screen with the expand button.</sub>
+
+```mermaid
+%%{init: {"theme": "base", "themeVariables": {"background": "#0d1117", "primaryColor": "#161b22", "primaryTextColor": "#e6edf3", "primaryBorderColor": "#30363d", "lineColor": "#58a6ff", "clusterBkg": "#0d1117", "clusterBorder": "#30363d", "fontFamily": "Segoe UI, Inter, Arial, sans-serif"}}}%%
+flowchart LR
+  subgraph PROJECTS["Projects"]
+    direction TB
+    TL["TruthLens<br/>Misinformation detection"]
+    JV["Jarvis AI<br/>Offline voice assistant"]
+    DF["Deepfake Detection<br/>Manipulated media"]
+    AO["AI AgentOps<br/>Agents in production"]
+  end
+
+  subgraph SKILLS["Core skills"]
+    direction TB
+    LLM["LLMs"]
+    RAG["RAG"]
+    AG["AI Agents"]
+    CV["Computer Vision"]
+    DL["Deep Learning"]
+    VOICE["Speech & Voice"]
+    OBS["Evaluation & Observability"]
+    WEB["Full-Stack Web"]
+  end
+
+  subgraph STACK["Tools"]
+    direction TB
+    PY["Python"]
+    PT["PyTorch"]
+    NX["Next.js"]
+    MI["Mistral"]
+    WH["Whisper"]
+    EN["EfficientNet-B4"]
+  end
+
+  TL --> LLM & RAG & CV & WEB
+  JV --> LLM & AG & VOICE
+  DF --> CV & DL
+  AO --> AG & OBS & LLM
+
+  RAG --> PY
+  LLM --> MI
+  VOICE --> WH
+  CV --> PT
+  DL --> EN & PT
+  WEB --> NX
+  OBS --> PY
+  AG --> PY
+
+
+  classDef project fill:#0f2a4a,stroke:#58a6ff,color:#e6edf3,stroke-width:1.5px
+  classDef skill fill:#161b22,stroke:#30363d,color:#e6edf3
+  classDef tool fill:#0d1117,stroke:#30363d,color:#8b949e
+  class TL,JV,DF,AO project
+  class LLM,RAG,AG,CV,DL,VOICE,OBS,WEB skill
+  class PY,PT,NX,MI,WH,EN tool
+```
+
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
+
 ## GitHub Activity
 
 <div align="center">
@@ -159,6 +223,45 @@ I use **C++** to sharpen problem-solving and algorithmic thinking.
 </picture>
 
 </div>
+
+## Guestbook
+
+<div align="center">
+
+Visited my profile? Leave a short note. It appears here automatically within about a minute.
+
+<a href="https://github.com/RAGHUL-web-dev/RAGHUL-web-dev/issues/new?template=guestbook.yml"><img src="https://img.shields.io/badge/Sign_the_guestbook-58a6ff?style=for-the-badge&logo=github&logoColor=0d1117&labelColor=58a6ff&color=58a6ff" alt="Sign the guestbook"/></a>
+
+</div>
+
+<!-- GUESTBOOK:START -->
+<p align="center"><sub>No signatures yet. Be the first to sign!</sub></p>
+<!-- GUESTBOOK:END -->
+
+<img src="./assets/divider.svg?v=2" width="100%" alt=""/>
+
+## Where I'm Based
+
+<sub>Interactive map: drag to move and scroll to zoom.</sub>
+
+```geojson
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "title": "Raghul J",
+        "description": "Software Engineer · Chennai, India",
+        "marker-color": "#58a6ff",
+        "marker-size": "large",
+        "marker-symbol": "star"
+      },
+      "geometry": { "type": "Point", "coordinates": [80.2707, 13.0827] }
+    }
+  ]
+}
+```
 
 ## Connect
 

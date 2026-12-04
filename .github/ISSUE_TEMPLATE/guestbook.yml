@@ -1,0 +1,17 @@
+name: ✍️ Sign the guestbook
+description: Leave a short note on Raghul's GitHub profile. It appears in the README within about a minute.
+title: "Guestbook: signed"
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for stopping by! Write a short message (up to 140 characters) and press **Submit new issue**.
+        Your GitHub avatar, username and message will be added to the guestbook on the profile, and this issue will close automatically.
+        Links and formatting are removed. Signing again replaces your previous message.
+  - type: textarea
+    id: message
+    attributes:
+      label: Message
+      placeholder: "Great projects! Keep building 🚀"
+    validations:
+      required: true
